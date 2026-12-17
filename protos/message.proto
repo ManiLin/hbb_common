@@ -88,6 +88,8 @@ message LoginRequest {
   string my_platform = 13;
   bytes hwid = 14;
   string avatar = 17;
+  // Label for the temporary remote cursor in AD sessions.
+  string my_ad_username = 18;
 }
 
 message Terminal {
